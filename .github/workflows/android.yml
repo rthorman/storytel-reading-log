@@ -21,11 +21,11 @@ jobs:
           gradle-version: '8.9'
       - run: bash scripts/test.sh
       - run: gradle --no-daemon testDebugUnitTest lint assembleRelease
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: reading-log-android
           path: app/build/outputs/apk/release/*.apk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: ui-verification
