@@ -23,7 +23,7 @@ jobs:
       BUILD_RUN_ID: ${{ inputs.run_id }}
       RELEASE_TAG: ${{ inputs.tag }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Verify source build
         shell: bash
         run: |
