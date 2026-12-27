@@ -101,6 +101,12 @@ Downloadable APK and ZIP files are attached to [GitHub Releases](https://github.
 
 This is an independent prototype, not affiliated with or endorsed by Storytel. Real-device testing with Storytel remains essential. Improvements and reproducible bug reports are welcome through [Issues](https://github.com/rthorman/storytel-reading-log/issues).
 
+## Credits
+
+Developed under Rickard Thorman’s direction in collaboration with ChatGPT and
+Codex, with AI-assisted implementation, visual design and documentation.
+See [art credits](docs/ART.md) for the illustration’s provenance.
+
 ## License
 
 Copyright © 2026 Rickard Thorman. Licensed under the **GNU Affero General Public License, version 3 or later** (`AGPL-3.0-or-later`). See [LICENSE](LICENSE). The license applies to the project’s source and project-authored materials; third-party dependencies retain their own licenses. The library illustration was generated using OpenAI image generation; see [art credits](docs/ART.md).
